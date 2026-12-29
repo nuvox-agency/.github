@@ -1,63 +1,35 @@
 <p align="center">
-  <img src="assets/nuvox-logo.svg" alt="NUVOX" width="280">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nuvox-agency/.github/main/profile/assets/nuvox-logo-marfim.svg">
+    <img src="https://raw.githubusercontent.com/nuvox-agency/.github/main/profile/assets/nuvox-logo.svg" alt="NUVOX" width="250">
+  </picture>
 </p>
 
-<h3 align="center">Estratégia, produto digital e operação comercial.</h3>
+<h2 align="center">Da primeira visita ao pedido de orçamento</h2>
 
-<p align="center">
-  Transformamos presença digital dispersa em sistemas que atraem, qualificam, convertem e aprendem.
-</p>
+A NUVOX é uma agência de marketing para empresas de serviços em Portugal.
 
-<p align="center">
-  <a href="https://nuvox.pt"><strong>Conhecer a NUVOX</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:contacto@nuvox.pt">Falar connosco</a>
-</p>
+Quando alguém encontra o seu site, percebe o que pode pedir, como entrar em contacto e o que
+acontece a seguir? Acompanhamos esse percurso com a sua equipa, desde a página que apresenta
+o serviço até à resposta ao pedido de orçamento.
 
----
+[Conhecer a NUVOX](https://nuvox.pt) · [Falar connosco](mailto:contacto@nuvox.pt)
 
-## O problema que resolvemos
+## O que fazemos
 
-Uma presença digital pode gerar actividade sem produzir clareza, procura qualificada ou
-continuidade comercial. A NUVOX liga estratégia, comunicação, tecnologia e operação num único
-sistema, com decisões explícitas e resultados observáveis.
+- **Presença digital.** Organizamos as páginas, os conteúdos e os contactos para que seja fácil perceber o que a empresa faz e em que zonas trabalha.
+- **Pedidos de orçamento.** Criamos formulários que recolhem os dados necessários para a equipa preparar uma resposta.
+- **Acompanhamento comercial.** Definimos com a equipa quem recebe cada pedido, como regista a resposta e quando volta a contactar o potencial cliente.
 
-## O que entregamos
+O Studio NUVOX é a nossa divisão de vídeo.
 
-| Frente | Resultado procurado |
-|---|---|
-| **Estratégia e posicionamento** | Uma direcção clara para a marca, a oferta e a comunicação |
-| **Experiências e produtos digitais** | Sites, portais e jornadas que tornam a próxima acção evidente |
-| **Conteúdo e distribuição** | Sistemas editoriais coerentes, mensuráveis e sustentáveis |
-| **Inteligência comercial** | Qualificação, contexto e prioridades para uma operação mais focada |
+## Engenharia e privacidade
 
-## Como trabalhamos
+Antes de entregar um formulário, testamos o percurso completo. Verificamos, por exemplo, se
+o visitante percebe que o pedido foi enviado e se a equipa o recebe com os dados necessários.
 
-**Diagnosticar → definir a direcção → construir → operar → medir → aprender**
+A equipa revê o trabalho apoiado por automação e assume a responsabilidade pela entrega.
+Protegemos os dados dos clientes e mantemos as credenciais fora dos repositórios.
+Só publicamos código depois de verificar a segurança, a documentação e os direitos de utilização.
 
-Cada projecto começa pelo contexto real do negócio. A tecnologia entra depois da decisão
-estratégica, como instrumento para executar melhor, reduzir trabalho repetitivo e tornar a operação
-mais consistente.
-
-> A estratégia é nossa. A IA é o motor. O resultado é seu.
-
-## Princípios de engenharia
-
-- **Privacidade desde a origem:** dados de clientes, credenciais e configuração de produção não são
-  publicados.
-- **Revisão humana:** automação apoia decisões e execução, sem apagar responsabilidade.
-- **Evidência antes de promessa:** entregas relevantes devem ser verificáveis e reproduzíveis.
-- **Código público por decisão:** um produto só é aberto quando segurança, documentação e direitos
-  de publicação estão claros.
-
-## Sobre estes repositórios
-
-O GitHub da NUVOX é a base técnica da organização, não um mostruário de dados de clientes. Por isso,
-grande parte do produto e da infraestrutura permanece privada. Este perfil público existe para
-apresentar a empresa, os seus princípios e os canais correctos de contacto.
-
-<p align="center">
-  <strong>NUVOX</strong><br>
-  Operação em Portugal · <a href="https://nuvox.pt">nuvox.pt</a> ·
-  <a href="mailto:contacto@nuvox.pt">contacto@nuvox.pt</a>
-</p>
+[Orientações para contribuições](https://github.com/nuvox-agency/.github/blob/main/CONTRIBUTING.md) · [Comunicar um problema de segurança](https://github.com/nuvox-agency/.github/blob/main/SECURITY.md)

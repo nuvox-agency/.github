@@ -24,7 +24,8 @@ privados enquanto essa for a decisão adequada de segurança e propriedade intel
 
 ## NUVOX
 
-Estratégia, produto digital e operação comercial para transformar presença digital em sistemas
-que atraem, qualificam, convertem e aprendem.
+Da primeira visita ao pedido de orçamento. A NUVOX é uma agência de marketing para empresas
+de serviços em Portugal. Trabalhamos a presença digital e a forma como cada empresa recebe
+e acompanha os pedidos de orçamento.
 
 [Visitar nuvox.pt](https://nuvox.pt) · [Contactar a NUVOX](mailto:contacto@nuvox.pt)
